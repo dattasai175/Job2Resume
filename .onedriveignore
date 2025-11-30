@@ -1,0 +1,7 @@
+# Ignore build folders from OneDrive sync
+.next/
+node_modules/
+out/
+build/
+.vercel/
+
